@@ -6,10 +6,16 @@ import SchoolIcon from '@mui/icons-material/School';
 const Education = () => {
   const educationData = [
     {
+      degree: 'B.Sc., Computer Science',
+      institution: 'A.R.C Viswanathan College',
+      university: 'Bharathidhasan University',
+      year: '2004',
+    },
+    {
       degree: 'M.Sc., Computer Science',
       institution: 'Dharumapuram Adhinam Arts College',
       university: 'Bharathidhasan University',
-      year: '2010',
+      year: '2007',
     },
   ];
 

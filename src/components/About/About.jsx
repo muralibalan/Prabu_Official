@@ -11,14 +11,14 @@ const About = () => {
     {
       icon: <SchoolIcon sx={{ fontSize: '3rem' }} />,
       title: 'Teaching Experience',
-      value: '17+',
+      value: '19+',
       unit: 'Years',
       color: '#10b981',
     },
     {
       icon: <GroupsIcon sx={{ fontSize: '3rem' }} />,
       title: 'Soft Skills Training',
-      value: '4+',
+      value: '10+',
       unit: 'Years',
       color: '#f59e0b',
     },
@@ -118,7 +118,7 @@ const About = () => {
                 mb: 3,
               }}
             >
-              With over 10 years of teaching experience and 4 years of soft skills training,
+              With over 19 years of teaching experience and 10 years of soft skills training,
               I am passionate about empowering individuals with knowledge and leadership skills.
               As a motivational speaker and experienced educator, I believe in fostering growth,
               building confidence, and creating positive change through effective communication

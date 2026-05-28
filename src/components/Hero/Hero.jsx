@@ -280,7 +280,7 @@ const Hero = () => {
                                     },
                                     {
                                         icon: <EmojiEventsIcon />,
-                                        number: '9+',
+                                        number: '20+',
                                         label: 'Awards',
                                     },
                                 ].map((item, i) => (
